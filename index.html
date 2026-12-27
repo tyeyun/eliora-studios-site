@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliora Studios — Lab-Grown Diamond Jewellery, Made to Order</title>
+<meta name="description" content="Eliora Studios: lab-grown diamond rings, necklaces, earrings and bracelets made to order. IGI certified from 0.30 ct. Message us on WhatsApp for your price.">
+<meta property="og:title" content="Eliora Studios — Lab-Grown Diamond Jewellery">
+<meta property="og:description" content="Simple pieces. Honest materials. Fair prices. Made to order, IGI certified.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/pink-diamond-ring.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E◆%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#2b2320;--muted:#7a6f68;--bg:#fbf8f5;--card:#fff;--gold:#b08d57;--gold-d:#96754a;--line:#ece2d8;--pink:#f7e8e4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1120px;margin:0 auto}
+.logo{font-size:22px;letter-spacing:3px;font-weight:700}
+.logo span{color:var(--gold)}
+.nav nav{display:flex;gap:22px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.nav nav a:hover{color:var(--gold-d)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 28px;border-radius:999px;font-family:Helvetica,Arial,sans-serif;font-size:14px;letter-spacing:1px;transition:.2s}
+.btn:hover{background:var(--gold-d)}
+.btn.gold{background:var(--gold)} .btn.gold:hover{background:var(--gold-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 48px}
+.eyebrow{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-d);margin-bottom:14px}
+h1{font-size:46px;line-height:1.15;font-weight:500;margin-bottom:18px}
+h1 em{color:var(--gold-d)}
+.lead{font-size:18px;color:#554a43;margin-bottom:26px;max-width:520px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted)}
+.trust b{color:var(--ink)}
+.hero-img{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(80,55,30,.18)}
+.hero-img img{width:100%;height:560px;object-fit:cover}
+section{padding:56px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 36px}
+h2{font-size:32px;font-weight:500;margin-bottom:10px}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{height:300px;overflow:hidden;background:linear-gradient(150deg,var(--pink),#efe3d3)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .ph img{transform:scale(1.04)}
+.ph-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--gold-d);font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-align:center;padding:20px}
+.ph-placeholder .gem{font-size:44px;line-height:1}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:19px;font-weight:500;line-height:1.35}
+.card .spec{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted)}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:12px}
+.price{font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;color:var(--gold-d)}
+.ask{font-family:Helvetica,Arial,sans-serif;font-size:13px;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.ask:hover{color:var(--gold-d)}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px;font-family:Helvetica,Arial,sans-serif}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step .n{font-size:28px;color:var(--gold);margin-bottom:8px}
+.step h3{font-size:18px;font-weight:500;margin-bottom:6px}
+.step p{font-size:15px;color:#554a43}
+.policy{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pol{padding:6px 2px}
+.pol h3{font-size:18px;font-weight:500;margin-bottom:8px;color:var(--gold-d)}
+.pol p,.pol li{font-size:15px;color:#554a43}
+.pol ul{padding-left:18px}
+.learn .grid{grid-template-columns:repeat(3,1fr)}
+.learn-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.learn-card h3{font-size:19px;font-weight:500;margin-bottom:10px;line-height:1.35}
+.learn-card p{font-size:15px;color:#554a43}
+.cta{background:linear-gradient(140deg,#3a2e26,#241c17);color:#f5ede4;border-radius:24px;padding:48px 36px;text-align:center}
+.cta h2{color:#fff}
+.cta p{max-width:560px;margin:0 auto 24px;color:#d8c9ba}
+footer{padding:40px 0 90px;text-align:center;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13px}
+footer .logo{color:var(--ink);margin-bottom:10px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;border-radius:999px;padding:14px 20px;font-family:Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;box-shadow:0 10px 28px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px}
+.wa-float:hover{background:#1fb857}
+@media(max-width:860px){
+ .nav nav{display:none}
+ .hero{grid-template-columns:1fr;padding:36px 0}
+ h1{font-size:34px} h2{font-size:26px}
+ .hero-img img{height:420px}
+ .grid,.pol-grid,.learn .grid{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .card .ph{height:340px}
+ section{padding:40px 0}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.hero-img img{height:360px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">ELIORA <span>STUDIOS</span></a>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#how">How it works</a>
+      <a href="#policies">Policies</a>
+      <a href="#learn">Learn</a>
+      <a href="https://wa.me/8613288914968" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Lab-grown diamond jewellery · Made to order</p>
+      <h1>Simple pieces.<br>Honest materials.<br><em>Fair prices.</em></h1>
+      <p class="lead">Colourful lab-grown diamonds in 18K gold, made for you. IGI certified from 0.30 ct, with a real person on WhatsApp to help you choose.</p>
+      <div class="hero-cta">
+        <a class="btn gold" href="https://wa.me/8613288914968?text=Hi%20Eliora%20Studios%2C%20I%27d%20like%20a%20price%20for%20a%20lab-grown%20diamond%20piece." target="_blank" rel="noopener">Message us on WhatsApp</a>
+        <a class="btn ghost" href="#collection">View the collection</a>
+      </div>
+      <div class="trust">
+        <span><b>IGI</b> certified ≥ 0.30 ct</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="assets/pink-diamond-ring.jpg" alt="Pink lab-grown diamond halo ring in 18K gold by Eliora Studios">
+    </div>
+  </div>
+
+  <section id="collection">
+    <div class="sec-head">
+      <p class="eyebrow">The collection</p>
+      <h2>Colour, made to order</h2>
+      <p>Every piece is made to your size and stone choice. Prices depend on carat and gold weight — message us for an exact quote, with no obligation.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="ph"><img src="assets/pink-diamond-ring.jpg" alt="1.50 ct pink lab-grown diamond double halo ring in 18K gold"></div>
+        <div class="body">
+          <h3>Pink Lab-Grown Diamond Double Halo Ring</h3>
+          <p class="spec">1.50 ct centre stone · 18K gold · IGI certified</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20please%20quote%20the%201.50%20ct%20pink%20lab-grown%20diamond%20double%20halo%20ring." target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><div class="ph-placeholder"><span class="gem">◆</span><span>Photo coming soon</span><span style="letter-spacing:0;text-transform:none;font-size:13px">Green oval halo ring</span></div></div>
+        <div class="body">
+          <h3>Green Oval Lab-Grown Diamond Halo Ring</h3>
+          <p class="spec">18K gold · IGI certified from 0.30 ct</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20please%20quote%20a%20green%20oval%20lab-grown%20diamond%20halo%20ring." target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><div class="ph-placeholder"><span class="gem">◆</span><span>Photo coming soon</span><span style="letter-spacing:0;text-transform:none;font-size:13px">Blue diamond tennis bracelet</span></div></div>
+        <div class="body">
+          <h3>Blue Lab-Grown Diamond Halo Tennis Bracelet</h3>
+          <p class="spec">18K gold · Made to your wrist size</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20please%20quote%20a%20blue%20lab-grown%20diamond%20tennis%20bracelet." target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><div class="ph-placeholder"><span class="gem">◆</span><span>Photo coming soon</span><span style="letter-spacing:0;text-transform:none;font-size:13px">Pink pear pendant necklace</span></div></div>
+        <div class="body">
+          <h3>Pink Pear Lab-Grown Diamond Pendant Necklace</h3>
+          <p class="spec">18K white gold · IGI certified from 0.30 ct</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20please%20quote%20a%20pink%20pear%20lab-grown%20diamond%20pendant%20necklace." target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><div class="ph-placeholder"><span class="gem">◆</span><span>Photo coming soon</span><span style="letter-spacing:0;text-transform:none;font-size:13px">Yellow diamond earrings</span></div></div>
+        <div class="body">
+          <h3>Yellow Lab-Grown Diamond Earrings</h3>
+          <p class="spec">18K gold · IGI certified from 0.30 ct</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20please%20quote%20yellow%20lab-grown%20diamond%20earrings." target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><div class="ph-placeholder"><span class="gem">◆</span><span>Your design</span><span style="letter-spacing:0;text-transform:none;font-size:13px">Send us a photo you love</span></div></div>
+        <div class="body">
+          <h3>Custom Design — Your Idea, Our Bench</h3>
+          <p class="spec">Send a reference photo · CAD preview before making</p>
+          <div class="foot"><span class="price">Message for price</span>
+          <a class="ask" href="https://wa.me/8613288914968?text=Hi%2C%20I%27d%20like%20a%20custom%20lab-grown%20diamond%20piece.%20Here%20is%20my%20idea%3A" target="_blank" rel="noopener">Start on WhatsApp →</a></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">More styles available on request — tell us the colour, shape and carat you have in mind.</p>
+  </section>
+
+  <section id="how">
+    <div class="sec-head">
+      <p class="eyebrow">How ordering works</p>
+      <h2>From message to doorstep</h2>
+      <p>Custom jewellery is a conversation, not a checkout button. Here is exactly how it goes.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Chat &amp; quote</h3><p>Message us on WhatsApp with the style, colour, carat and ring size. We reply with an exact price.</p></div>
+      <div class="step"><div class="n">02</div><h3>50% deposit</h3><p>Pay a 50% deposit via PayPal. We prepare a CAD preview for your approval before making.</p></div>
+      <div class="step"><div class="n">03</div><h3>Made for you</h3><p>Your piece is made to order, checked, and photographed for you before dispatch.</p></div>
+      <div class="step"><div class="n">04</div><h3>Balance &amp; delivery</h3><p>Pay the balance before shipping. Free insured worldwide delivery; import duties are paid by the buyer.</p></div>
+    </div>
+  </section>
+</main>
+
+<section id="policies" class="policy">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ordering, shipping &amp; returns</p>
+      <h2>Clear policies, no surprises</h2>
+    </div>
+    <div class="pol-grid">
+      <div class="pol"><h3>Certification</h3><p>Stones of <strong>0.30 ct and above</strong> come with an <strong>IGI certificate</strong>. Smaller stones include an Eliora Studios brand authenticity card.</p></div>
+      
+      
+      
+      
+      <div class="pol"><h3>Before you pay</h3><ul><li>Exact quote confirmed in writing</li><li>CAD preview approved by you</li><li>Finished-piece photos before dispatch</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="learn" class="learn">
+    <div class="sec-head">
+      <p class="eyebrow">Learn</p>
+      <h2>The questions everyone asks us</h2>
+      <p>Honest answers, before you spend anything.</p>
+    </div>
+    <div class="grid">
+      <article class="learn-card"><h3>Is a lab-grown diamond a real diamond?</h3><p>Yes. It is carbon crystal with the same chemical, physical and optical properties as a mined diamond — same hardness, same fire. The difference is origin and price, not the stone itself. It is not cubic zirconia or moissanite.</p></article>
+      <article class="learn-card"><h3>Will the colour fade?</h3><p>No. Pink, green, blue and yellow lab-grown diamonds get their colour during growth, not from a surface coating. The colour does not wash off, fade in sunlight, or change with normal wear.</p></article>
+      <article class="learn-card"><h3>How do I read an IGI certificate?</h3><p>Check the carat, colour, clarity and cut grades, and match the certificate number to the laser inscription on the stone. Every Eliora piece from 0.30 ct includes its IGI report so you can verify exactly what you bought.</p></article>
+      <article class="learn-card"><h3>Why is it so much cheaper?</h3><p>Lab-grown colour diamonds skip mining, scarcity pricing and several layers of middlemen. You pay for the stone, the gold and the craftsmanship — not for rarity. That is the whole point of Eliora Studios.</p></article>
+      <article class="learn-card"><h3>What if my ring size is wrong?</h3><p>Message us before ordering and we will help you measure at home. If the size is still off, talk to us within 14 days — custom pieces can be remade with a 20% remake fee, and we will always try the simplest fix first.</p></article>
+      <article class="learn-card"><h3>Can I trust ordering by chat?</h3><p>You approve the quote in writing, approve the CAD preview, see photos of the finished piece, and pay through PayPal. Nothing is made or shipped without your confirmation at each step.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>Tell us what you are dreaming of</h2>
+      <p>A colour, a shape, a photo you saved — send it to us on WhatsApp and we will reply with honest advice and an exact price.</p>
+      <a class="btn gold" href="https://wa.me/8613288914968?text=Hi%20Eliora%20Studios%2C%20I%27d%20like%20help%20choosing%20a%20lab-grown%20diamond%20piece." target="_blank" rel="noopener">Chat on WhatsApp · +86 132 8891 4968</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">ELIORA <span style="color:var(--gold)">STUDIOS</span></div>
+  <p>Simple pieces. Honest materials. Fair prices.<br>Made for every day, kept for a lifetime.</p>
+  <p style="margin-top:10px">WhatsApp <a href="https://wa.me/8613288914968" target="_blank" rel="noopener">+86 132 8891 4968</a> · Lab-grown diamonds · IGI certified from 0.30 ct</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/8613288914968?text=Hi%20Eliora%20Studios%2C%20I%27d%20like%20a%20price." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 WhatsApp us</a>
+</body>
+</html>
